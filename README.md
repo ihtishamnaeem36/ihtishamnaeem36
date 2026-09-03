@@ -1,10 +1,11 @@
 # Hi, I'm Ihtisham Naeem 👋
 
-** BS Genetics · University of Swat, Pakistan**
+**Genetics · University of Swat, Pakistan**
 
 [![ORCID](https://img.shields.io/badge/ORCID-0009--0004--0911--0852-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0009-0004-0911-0852)
-[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Ihtisham%20Naeem-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ihtisham%20Naeem-0077B5?logo=linkedin&logoColor=white)]([https://linkedin.com/in/ihtishamnaeem36](https://www.linkedin.com/in/ihtisham-naeem-36b051301/)
+[![Google Scholar](https://img.shields.io/badge/Google%20Scholar-Ihtisham%20Naeem-4285F4?logo=googlescholar&logoColor=white)](https://scholar.google.com/citations?user=Zx16-hgAAAAJ&hl=en)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Ihtisham%20Naeem-00CCBB?logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Ihtisham-Naeem-2?ev=hdr_xprf)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ihtisham%20Naeem-0077B5?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ihtisham-naeem-36b051301/)
 
 ---
 
